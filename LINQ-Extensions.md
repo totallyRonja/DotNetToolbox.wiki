@@ -1,6 +1,6 @@
 ## Adjacents
 
-The Pair and Triplet methods transform enumerables into enumerables that have 2 or 3 adjacent elements packed into tuples.
+The Pair and Triplet methods transform enumerables into enumerables that have 2 or 3 adjacent elements packed into tuples, similar to `enumerable.Zip(Enumerable.Skip(1))`, but without possible multiple enumeration.
 
 ```cs
 int[] arr = {0, 1, 2, 3};
