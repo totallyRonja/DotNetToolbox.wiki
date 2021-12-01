@@ -5,4 +5,5 @@ The Pair and Triplet methods transform enumerables into enumerables that have 2 
 ```cs
 int[] arr = {0, 1, 2, 3};
 Console.WriteLine(string.Concat(arr.Pair())); // {(0, 1), (1, 2), (2, 3)}
+Console.WriteLine(string.Concat(arr.Triplet())); // {(0, 1, 2), (1, 2, 3)}
 ```
