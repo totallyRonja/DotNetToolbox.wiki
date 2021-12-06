@@ -1,0 +1,2 @@
+A wrapper you can use to view and edit 1d collections(as long as they inherit IList<T>, which most do) with 2d coordinates.
+Create a new one using `new ListView2d(sourceCollection, width, height)` and then read using `view[x, y]`
