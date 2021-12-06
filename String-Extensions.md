@@ -1,0 +1,1 @@
+`string.Join`, `string.IsNullOrEmpty` and `string.IsNullOrWhitespace` now have matching extension methods.
